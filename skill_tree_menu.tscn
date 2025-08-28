@@ -1,0 +1,126 @@
+[gd_scene load_steps=14 format=3 uid="uid://hfja6ipj3lkp"]
+
+[ext_resource type="Script" uid="uid://mtbbl7u1ad7u" path="res://skill_tree_menu.gd" id="1_kerdn"]
+[ext_resource type="Shader" uid="uid://d05ymjl1ls4dt" path="res://skill_tree_menu.gdshader" id="2_isoh1"]
+[ext_resource type="Texture2D" uid="uid://w522el222aml" path="res://sceneBackgrounds/h1.png" id="3_vir14"]
+[ext_resource type="Texture2D" uid="uid://cej2tcsithrvq" path="res://sceneBackgrounds/h2.png" id="4_ucysx"]
+[ext_resource type="Texture2D" uid="uid://b8ugfuqcpbtvj" path="res://sceneBackgrounds/h3.png" id="5_g2rin"]
+[ext_resource type="Texture2D" uid="uid://cfls6ptl4qsrk" path="res://sceneBackgrounds/a1.png" id="6_pw51p"]
+[ext_resource type="Texture2D" uid="uid://b5mo30l6pua6y" path="res://sceneBackgrounds/fw.png" id="7_snof1"]
+[ext_resource type="Texture2D" uid="uid://ca7jniu6kbt8s" path="res://sceneBackgrounds/a2.png" id="7_tttkh"]
+[ext_resource type="Texture2D" uid="uid://doe0qnvjo00j8" path="res://sceneBackgrounds/c1.png" id="9_0mgm6"]
+[ext_resource type="Texture2D" uid="uid://cqa30oc4scqyj" path="res://sceneBackgrounds/c2.png" id="10_pen02"]
+[ext_resource type="Texture2D" uid="uid://boj20ruf1b2yb" path="res://sceneBackgrounds/c3.png" id="11_n8c03"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ur1dk"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b4lav"]
+shader = ExtResource("2_isoh1")
+shader_parameter/lod = 0.0
+
+[node name="SkillTreeMenu" type="Control"]
+process_mode = 3
+material = SubResource("CanvasItemMaterial_ur1dk")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kerdn")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_b4lav")
+layout_mode = 0
+offset_right = 319.0
+offset_bottom = 180.0
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_left = 91.0
+offset_right = 234.0
+offset_bottom = 178.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HealthSkill1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("3_vir14")
+icon_alignment = 1
+
+[node name="HealthSkill2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("4_ucysx")
+icon_alignment = 1
+
+[node name="HealthSkill3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("5_g2rin")
+icon_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="AttackSkill1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("6_pw51p")
+icon_alignment = 1
+
+[node name="ForgottenWeapon" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("7_snof1")
+icon_alignment = 1
+
+[node name="AttackSkill2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("7_tttkh")
+icon_alignment = 1
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="ClassSkill1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("9_0mgm6")
+icon_alignment = 1
+
+[node name="ClassSkill2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("10_pen02")
+icon_alignment = 1
+
+[node name="ClassSkill3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(45, 45)
+layout_mode = 2
+icon = ExtResource("11_n8c03")
+icon_alignment = 1
+
+[node name="Purchase" type="Button" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Purchase Skill"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/HealthSkill1" to="." method="_on_health_skill_1_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/HealthSkill2" to="." method="_on_health_skill_2_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer/HealthSkill3" to="." method="_on_health_skill_3_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/AttackSkill1" to="." method="_on_attack_skill_1_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/ForgottenWeapon" to="." method="_on_forgotten_weapon_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer2/AttackSkill2" to="." method="_on_attack_skill_2_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3/ClassSkill1" to="." method="_on_class_skill_1_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3/ClassSkill2" to="." method="_on_class_skill_2_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer3/ClassSkill3" to="." method="_on_class_skill_3_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Purchase" to="." method="_on_purchase_pressed"]

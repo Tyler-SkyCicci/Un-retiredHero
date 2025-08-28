@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://chs22t231rgkj"]
+
+[ext_resource type="Texture2D" uid="uid://b4l6t5ghlwpty" path="res://sceneBackgrounds/stage0.png" id="1_tiu7s"]
+
+[node name="IntroCutSceneMain" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+
+[node name="Stage0" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(309, 37)
+texture = ExtResource("1_tiu7s")

@@ -1,0 +1,36 @@
+[gd_scene load_steps=3 format=3 uid="uid://dhyhjuptao1x0"]
+
+[ext_resource type="Texture2D" uid="uid://k8jahfcn2e5d" path="res://Small_Iceball_9x24.png" id="1_bdoui"]
+[ext_resource type="Script" uid="uid://cn1b01mrb2mw2" path="res://hud.gd" id="1_hnam1"]
+
+[node name="Hud" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hnam1")
+
+[node name="MemoryTexture" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 270.0
+offset_top = -1.0
+offset_right = 292.0
+offset_bottom = 27.0
+texture = ExtResource("1_bdoui")
+stretch_mode = 4
+
+[node name="MemoryCountLabel" type="Label" parent="MemoryTexture"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 17.0
+offset_top = -11.0
+offset_right = 41.0
+offset_bottom = 12.0
+grow_vertical = 2
+text = "x 00"
+horizontal_alignment = 1
+vertical_alignment = 3

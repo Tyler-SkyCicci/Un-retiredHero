@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://c2dgi0nlqwjb3"]
+
+[ext_resource type="Texture2D" uid="uid://cqy73etutc06l" path="res://sceneBackgrounds/title.png" id="1_gfi6x"]
+[ext_resource type="Script" uid="uid://dibqt07rb63ea" path="res://title_to_selector.gd" id="2_0h1as"]
+
+[node name="title" type="Node2D"]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Title" type="Sprite2D" parent="."]
+top_level = true
+position = Vector2(160, 90)
+texture = ExtResource("1_gfi6x")
+
+[node name="titleToSelector" type="Button" parent="."]
+offset_right = 320.0
+offset_bottom = 180.0
+script = ExtResource("2_0h1as")
+
+[connection signal="pressed" from="titleToSelector" to="titleToSelector" method="_on_pressed"]

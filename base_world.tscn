@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://binysnge7hyx7"]
+
+[ext_resource type="Script" uid="uid://b1ouu7e26fnx8" path="res://base_world.gd" id="1_na31s"]
+[ext_resource type="PackedScene" uid="uid://duhnk361nb2ol" path="res://memorycollectable.tscn" id="3_dpx8u"]
+[ext_resource type="PackedScene" uid="uid://tylqhfhvk6sa" path="res://fighter.tscn" id="3_ymuon"]
+
+[node name="baseWorld" type="Node2D"]
+script = ExtResource("1_na31s")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+visible = false
+position = Vector2(-46, 29)
+scale = Vector2(4.4375, 1)
+polygon = PackedVector2Array(0, -24, 0, 168, 320, 168, 320, -24, 312, -24, 312, 136, 98.7042, 123, 84.2817, 91, 68.0563, 107, 48.2253, 131, 8.56338, 131, 8, -24)
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D/CollisionPolygon2D"]
+color = Color(0.264797, 0.547858, 0.355992, 1)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(1, 0)
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2"]
+polygon = PackedVector2Array(-2, 2, -2, 135, 297, 137, 503, 152, 803, 164, 1048, 133, 1327, 150, 1330, -10, 1387, -11, 1388, 200, 1135, 204, 700, 204, -52, 205, -50, -37, 494, -38, 1049, -44, 1333, -56, 1326, -6, 845, -8)
+
+[node name="Polygon2D" type="Polygon2D" parent="StaticBody2D2/CollisionPolygon2D"]
+color = Color(0.831047, 0.935157, 0.983246, 1)
+
+[node name="MemoryCollectable" parent="." instance=ExtResource("3_dpx8u")]
+position = Vector2(128, 120)
+
+[node name="MemoryCollectable2" parent="." instance=ExtResource("3_dpx8u")]
+position = Vector2(424, 128)
+
+[node name="MemoryCollectable3" parent="." instance=ExtResource("3_dpx8u")]
+position = Vector2(272, 120)
+
+[node name="Fighter" parent="." instance=ExtResource("3_ymuon")]
+position = Vector2(24, 136)

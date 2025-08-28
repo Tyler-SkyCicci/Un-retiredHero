@@ -1,0 +1,281 @@
+[gd_scene load_steps=37 format=3 uid="uid://bbyyvqj18q5r6"]
+
+[ext_resource type="Script" uid="uid://bbe5ivvf1xrpg" path="res://fighter_button.gd" id="1_7asor"]
+[ext_resource type="Script" uid="uid://kxns4yes7iti" path="res://start.gd" id="1_q3hc5"]
+[ext_resource type="Script" uid="uid://bxwdx1jhyk68l" path="res://ranger_button.gd" id="2_uobf3"]
+[ext_resource type="Script" uid="uid://blxj3jkc824h3" path="res://druid_button.gd" id="3_rmnmm"]
+[ext_resource type="Texture2D" uid="uid://6smeokr5glu0" path="res://Wizard Pack/Wizard Pack/Idle.png" id="4_5a85v"]
+[ext_resource type="Texture2D" uid="uid://bhftd70wrql70" path="res://Huntress 2/Huntress 2/Sprites/Character/Idle.png" id="5_40lwt"]
+[ext_resource type="Texture2D" uid="uid://dr8e6f115sw4e" path="res://Fantasy Warrior/Fantasy Warrior/Sprites/Idle.png" id="5_gn4sk"]
+[ext_resource type="Script" uid="uid://8giuenqn5mfi" path="res://class_sprite.gd" id="6_ti6od"]
+[ext_resource type="Texture2D" uid="uid://ctoud1wjcnlom" path="res://sceneBackgrounds/select.png" id="9_t80hi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l5cuj"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(0, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjrpk"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(115, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2qlb"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(230, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_guqv3"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(345, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3ynf"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(460, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s21v7"]
+atlas = ExtResource("4_5a85v")
+region = Rect2(575, 0, 115, 95)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y817v"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(0, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pedpb"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(162, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2w4m"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(324, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fd0w"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(486, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qttp"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(648, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vfner"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(810, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wli6a"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(972, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uoa2j"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(1134, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hrvxb"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(1296, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28pgb"]
+atlas = ExtResource("5_gn4sk")
+region = Rect2(1458, 36, 162, 81)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7cuw8"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fg5o"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vdru"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4ka6"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(300, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jx8cq"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(400, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6qiv3"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(500, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqd1p"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(600, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x40fo"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(700, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orsqv"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(800, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bepsr"]
+atlas = ExtResource("5_40lwt")
+region = Rect2(900, 0, 100, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8tj35"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l5cuj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hjrpk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qlb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_guqv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g3ynf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s21v7")
+}],
+"loop": true,
+"name": &"Druid Idle",
+"speed": 6.0
+}, {
+"frames": [],
+"loop": true,
+"name": &"Empty",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y817v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pedpb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l2w4m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0fd0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qttp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vfner")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wli6a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uoa2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hrvxb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28pgb")
+}],
+"loop": true,
+"name": &"Fighter Idle",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7cuw8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fg5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vdru")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4ka6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jx8cq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6qiv3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yqd1p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x40fo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_orsqv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bepsr")
+}],
+"loop": true,
+"name": &"Ranger Idle",
+"speed": 11.0
+}]
+
+[node name="HeroType Selector" type="Node2D"]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Select Hero Type"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_direction = 2
+layout_mode = 2
+size_flags_vertical = 5
+
+[node name="Fighter Button" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_stretch_ratio = 0.0
+text = "Fighter"
+script = ExtResource("1_7asor")
+
+[node name="Ranger Button" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 0
+text = "Ranger"
+script = ExtResource("2_uobf3")
+
+[node name="Druid Button" type="Button" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 10
+text = "Druid"
+script = ExtResource("3_rmnmm")
+
+[node name="ClassSprite" type="AnimatedSprite2D" parent="VBoxContainer/HBoxContainer"]
+position = Vector2(158, 71)
+scale = Vector2(1.001, 1)
+sprite_frames = SubResource("SpriteFrames_8tj35")
+animation = &"Ranger Idle"
+script = ExtResource("6_ti6od")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 10
+
+[node name="Start" type="Button" parent="VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+action_mode = 0
+text = "Start Game!"
+script = ExtResource("1_q3hc5")
+
+[node name="Select" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(160, 90)
+texture = ExtResource("9_t80hi")
+
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/Fighter Button" to="VBoxContainer/HBoxContainer/Fighter Button" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/Ranger Button" to="VBoxContainer/HBoxContainer/Ranger Button" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer/Druid Button" to="VBoxContainer/HBoxContainer/Druid Button" method="_on_pressed"]
+[connection signal="pressed" from="VBoxContainer/HBoxContainer2/Start" to="VBoxContainer/HBoxContainer2/Start" method="_on_pressed"]

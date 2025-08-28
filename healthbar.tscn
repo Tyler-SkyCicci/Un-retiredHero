@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://c5lpsshfb457w"]
+
+[ext_resource type="Script" uid="uid://blg1md6ks28jq" path="res://healthbar.gd" id="1_pr8yp"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_brull"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5jlc8"]
+bg_color = Color(1, 0, 0.235294, 1)
+
+[node name="Healthbar" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pr8yp")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 112.0
+offset_bottom = 16.0
+theme_override_styles/background = SubResource("StyleBoxFlat_brull")
+theme_override_styles/fill = SubResource("StyleBoxFlat_5jlc8")
+max_value = 3.0
+value = 2.0
+show_percentage = false
